@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "422866025952",
+    "firebase_url": "https://medbox-63eb6-default-rtdb.europe-west1.firebasedatabase.app",
+    "project_id": "medbox-63eb6",
+    "storage_bucket": "medbox-63eb6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:422866025952:android:9f1b057180470295cabf85",
+        "android_client_info": {
+          "package_name": "com.example.medbox_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBhz5HGOX5XuFqPVhV9wNtZnlisAoIFaCk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
